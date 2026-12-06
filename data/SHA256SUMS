@@ -1,4 +1,4 @@
-9d1920b7fe69aca594e0794d5e295e99505496bc7188ffd85a930649e5daeb00  Koreplay-mobile-universal-v1.0.10.apk
+0981a50cff67acf209c15ba1f0e922e3559a12c2870c5de774ee1fca51b47b06  Koreplay-mobile-universal-v1.0.10.apk
 c59f88d9522b8716a213ebcd3fab58fa30cdeccf9439e64b55eef9b371c3d219  ijk-arm64-v8a-v1.0.2.koreplugin
 e91188e111a2e772d7970c8a7c3d21b64b36bfe05dd171114f996e983fd27550  ijk-armeabi-v7a-v1.0.2.koreplugin
 a32b5883f4b9ee60250ccfffe7c9469628990c3682fe80d07472f96ea732afb8  java-arm64-v8a-v1.0.1.koreplugin
@@ -11,8 +11,8 @@ c68393ef4c65bc4e0eb884664b44be8f4abadc19444949f6a962edf33446b16c  python-arm64-v
 ff4415043927ec0b9b0616d1ceca62b5e38755717d4e243503f26ab022a0dedc  python-armeabi-v7a-v1.0.2.koreplugin
 e9b2027ae609439d889fcb39882a4b43b52e99ad20433eb865409d61ee30bcfc  quickjs-arm64-v8a-v1.0.2.koreplugin
 798dc144250cd1b861a820d80cf09bf28d7932ddb8736f34dda32e99e3124076  quickjs-armeabi-v7a-v1.0.2.koreplugin
-2950d6c1f0c8acd847c94b0df7e303a712846bed9b08e4dfeef9d9a5e599644e  ui-arm64-v8a-v1.0.12.koreplugin
-4cf5fbe935e97025c4128b2727b3c04000f51b01dae3063ba86029a34276e6d6  ui-armeabi-v7a-v1.0.12.koreplugin
+2d5a68bd0e4a358891b031326836b2532bd556ce5ec8abd9ba34cea6b83e8c44  ui-arm64-v8a-v1.0.12.koreplugin
+9a12ce74c13fe97187fa14e52c1d2e2d8dd9d8204736cc52875a322eadd44935  ui-armeabi-v7a-v1.0.12.koreplugin
 6d0bb8324ad3a240d8c25d1a17642d5e4d8d02648380f388bacd93d20cf3e7c7  demo-arm64-v8a-v1.0.1.koreplugin
 82a5742d51f877553942a04288a525f7fcc565e6654d6716f34cc89c3bbfb23c  demo-armeabi-v7a-v1.0.1.koreplugin
 79c762dec73aeeea4c742d506c1a45258dd6e390b4857440db989b8db4d15d9c  nodeprojects-arm64-v8a-v1.0.1.koreplugin

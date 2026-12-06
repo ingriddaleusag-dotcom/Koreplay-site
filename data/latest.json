@@ -2,7 +2,7 @@
   "distribution": "restricted",
   "releaseTag": "v1.6.0-build.13",
   "releaseName": "Koreplay v1.6.0-build.13",
-  "publishedAt": "2026-12-06T01:11:24Z",
+  "publishedAt": "2026-12-06T03:01:02Z",
   "hostVersion": "1.0.10",
   "hostApi": 1,
   "packages": [
@@ -12,7 +12,7 @@
       "version": "1.0.10",
       "file": "Koreplay-mobile-universal-v1.0.10.apk",
       "size": 16398113,
-      "sha256": "9d1920b7fe69aca594e0794d5e295e99505496bc7188ffd85a930649e5daeb00"
+      "sha256": "0981a50cff67acf209c15ba1f0e922e3559a12c2870c5de774ee1fca51b47b06"
     },
     {
       "id": "ijk",
@@ -115,16 +115,16 @@
       "abi": "arm64-v8a",
       "version": "1.0.12",
       "file": "ui-arm64-v8a-v1.0.12.koreplugin",
-      "size": 5111288,
-      "sha256": "2950d6c1f0c8acd847c94b0df7e303a712846bed9b08e4dfeef9d9a5e599644e"
+      "size": 5111408,
+      "sha256": "2d5a68bd0e4a358891b031326836b2532bd556ce5ec8abd9ba34cea6b83e8c44"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
       "version": "1.0.12",
       "file": "ui-armeabi-v7a-v1.0.12.koreplugin",
-      "size": 5110969,
-      "sha256": "4cf5fbe935e97025c4128b2727b3c04000f51b01dae3063ba86029a34276e6d6"
+      "size": 5111092,
+      "sha256": "9a12ce74c13fe97187fa14e52c1d2e2d8dd9d8204736cc52875a322eadd44935"
     },
     {
       "id": "demo",
