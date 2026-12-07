@@ -10,22 +10,24 @@
     "updatedAt": {"type": "string", "format": "date-time"},
     "mirrors": {
       "type": "array",
+      "maxItems": 20,
       "items": {
         "type": "object",
         "required": ["name", "prefix"],
         "properties": {
           "name": {"type": "string", "minLength": 1},
-          "prefix": {"type": "string", "pattern": "^https?://"}
+          "prefix": {"type": "string", "pattern": "^https?://", "maxLength": 2048}
         }
       }
     },
     "entries": {
       "type": "array",
+      "maxItems": 500,
       "items": {
         "type": "object",
         "required": ["id", "name", "kind", "versions"],
         "properties": {
-          "id": {"type": "string", "pattern": "^[a-zA-Z0-9_.-]+$"},
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]{0,39}$", "minLength": 1, "maxLength": 40},
           "name": {"type": "string", "minLength": 1},
           "kind": {"enum": ["host", "plugin"]},
           "category": {"type": "string"},
@@ -33,11 +35,12 @@
           "versions": {
             "type": "array",
             "minItems": 1,
+            "maxItems": 20000,
             "items": {
               "type": "object",
               "required": ["version", "abi", "url", "size", "sha256"],
               "properties": {
-                "version": {"type": "string", "pattern": "^[0-9]+(\.[0-9]+)*$"},
+                "version": {"type": "string", "pattern": "^v?[0-9]+([.][0-9]+){0,3}([-+][0-9A-Za-z.-]+)?$", "maxLength": 80},
                 "versionCode": {"type": "integer", "minimum": 1},
                 "abi": {"enum": ["all", "universal", "any", "arm64-v8a", "armeabi-v7a", "x86_64", "x86"]},
                 "url": {"type": "string", "minLength": 1},
@@ -47,7 +50,7 @@
                 "publishedAt": {"type": "string", "format": "date-time"},
                 "releaseTag": {"type": "string"},
                 "prerelease": {"type": "boolean"},
-                "minSdk": {"type": "integer", "minimum": 1},
+                "minSdk": {"type": "integer", "minimum": 1, "maximum": 10000},
                 "minHostVersion": {"type": "string"},
                 "maxHostVersion": {"type": "string"},
                 "minHostApi": {"type": "integer", "minimum": 1},
