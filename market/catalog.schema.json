@@ -32,6 +32,7 @@
           "kind": {"enum": ["host", "plugin"]},
           "category": {"type": "string"},
           "description": {"type": "string"},
+          "icon": {"type": "string", "maxLength": 2048, "description": "Optional PNG, JPEG or GIF icon, relative to catalog.json or an HTTP/HTTPS URL. Empty, missing or failed images use the app fallback icon."},
           "versions": {
             "type": "array",
             "minItems": 1,

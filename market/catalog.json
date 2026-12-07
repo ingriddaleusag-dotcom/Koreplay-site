@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Koreplay 插件市场",
   "description": "公开发布的本体与插件，保留各架构的历史版本。",
-  "updatedAt": "2026-12-07T12:43:43.729619Z",
+  "updatedAt": "2026-12-07T13:20:19.048793Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -43,7 +43,8 @@
           "minSdk": 26,
           "hostApi": 1
         }
-      ]
+      ],
+      "icon": "./icons/host.png"
     },
     {
       "id": "demo",
@@ -76,7 +77,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/demo.png"
     },
     {
       "id": "ijk",
@@ -109,7 +111,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/ijk.png"
     },
     {
       "id": "java",
@@ -142,7 +145,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/java.png"
     },
     {
       "id": "media3",
@@ -199,7 +203,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/media3.png"
     },
     {
       "id": "node",
@@ -232,7 +237,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/node.png"
     },
     {
       "id": "nodeprojects",
@@ -265,7 +271,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/nodeprojects.png"
     },
     {
       "id": "python",
@@ -298,7 +305,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/python.png"
     },
     {
       "id": "quickjs",
@@ -355,7 +363,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/quickjs.png"
     },
     {
       "id": "ssh",
@@ -388,7 +397,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/ssh.png"
     },
     {
       "id": "ui",
@@ -445,7 +455,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/ui.png"
     },
     {
       "id": "webpages",
@@ -478,7 +489,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/webpages.png"
     },
     {
       "id": "zhuiju",
@@ -535,7 +547,8 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
         }
-      ]
+      ],
+      "icon": "./icons/zhuiju.png"
     }
   ]
 }

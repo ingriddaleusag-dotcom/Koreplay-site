@@ -35,6 +35,8 @@ https://ingriddaleusag-dotcom.github.io/Koreplay-site/market/catalog.json
 
 `description` 是各插件自己的功能介绍。官方目录不复制整份 Release 更新日志，也不保留 `releaseTag`、`prerelease` 这类发布内部信息。第三方市场如需补充某个版本的专属说明，可选填该版本的 `notes`；留空时界面不显示说明区。
 
+每项可选填 `"icon": "./icons/ssh.png"`，也可以使用完整 HTTP/HTTPS 图片地址。支持 PNG、JPG/JPEG 和 GIF（包含动画）；地址相对于 `catalog.json` 解析。未填写、空值或图片加载失败时显示默认图标。图标跟随所选下载线路；自建市场把 `icons/` 与安装包一起迁移即可。图标不放在每个版本下，同一插件的各版本共用一个图标。
+
 ## 可选加速
 
 `mirrors` 是可选的 `[{"name":"显示名称","prefix":"https://加速服务/"}]`。用户可以选择直连或输入自己的前缀。服务前缀直接放在原始 HTTP/HTTPS 地址前；软件不预置服务地址。自建服务器通常选择直连。
@@ -46,3 +48,5 @@ https://ingriddaleusag-dotcom.github.io/Koreplay-site/market/catalog.json
 主仓库 `tools/ci/sync-market.py` 读取公开 Release，校验 GitHub 提供的下载大小和 SHA-256，再读取插件清单／本体元数据。新版本的文件和 JSON 放在同一次 Git 提交中；同版本、同架构出现不同内容会停止发布。默认只读取公开仓库已发布的内容。正式发布流程可额外同步一个已完成发布的新 Release，不会遍历私有历史。
 
 所有目录都是普通 Git 文件，GitHub 单文件 100 MiB 限制由发布脚本在写入前检查。安装包超过限制时同步明确失败，需先调整分发方案；不会提交占位文件或将下载页面冒充安装包。
+
+官方默认图标源文件保存在主仓库 `tools/market/icons/`，同步脚本同时复制到 `market/icons/`，只为尚未配置图标的对应条目补上相对路径；目录中维护者已经设置的 `icon` 不会被覆盖。新增插件没有默认图标也能正常发布和安装。
