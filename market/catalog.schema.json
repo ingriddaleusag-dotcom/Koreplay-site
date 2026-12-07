@@ -48,8 +48,6 @@
                 "sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
                 "notes": {"type": "string"},
                 "publishedAt": {"type": "string", "format": "date-time"},
-                "releaseTag": {"type": "string"},
-                "prerelease": {"type": "boolean"},
                 "minSdk": {"type": "integer", "minimum": 1, "maximum": 10000},
                 "minHostVersion": {"type": "string"},
                 "maxHostVersion": {"type": "string"},

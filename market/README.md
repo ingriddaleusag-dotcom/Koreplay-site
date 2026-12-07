@@ -27,12 +27,13 @@ https://ingriddaleusag-dotcom.github.io/Koreplay-site/market/catalog.json
   "url": "./packages/demo/1.0.0/arm64-v8a/demo-arm64-v8a-v1.0.0.koreplugin",
   "size": 12345,
   "sha256": "64 位十六进制 SHA-256",
-  "notes": "本版本更新说明",
   "publishedAt": "2026-12-07T00:00:00Z"
 }
 ```
 
 `url` 支持相对 JSON 的路径和完整 HTTP/HTTPS 地址。`abi` 为设备架构；通用 APK 使用 `all`。本体的 `versionCode` 取包内实际值，用于准确判断应用更新；插件按数字版本比较。`minHostApi`、`maxHostApi`、`guardSha256` 从签名插件清单读取，安装前预判兼容性，最终仍由软件原有签名和依赖检查决定。选择历史版本不代表该包适配当前本体。Android 系统安装器可能拒绝覆盖安装更低 versionCode 的 APK。
+
+`description` 是各插件自己的功能介绍。官方目录不复制整份 Release 更新日志，也不保留 `releaseTag`、`prerelease` 这类发布内部信息。第三方市场如需补充某个版本的专属说明，可选填该版本的 `notes`；留空时界面不显示说明区。
 
 ## 可选加速
 
