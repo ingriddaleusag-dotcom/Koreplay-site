@@ -38,7 +38,7 @@ https://ingriddaleusag-dotcom.github.io/Koreplay-site/market/catalog.json
 
 `mirrors` 是可选的 `[{"name":"显示名称","prefix":"https://加速服务/"}]`。用户可以选择直连或输入自己的前缀。服务前缀直接放在原始 HTTP/HTTPS 地址前；软件不预置服务地址。自建服务器通常选择直连。
 
-目录中的三个服务在 2026-12-07 已使用 HTTPS 请求公开 JSON 和完整小插件包，校验实际响应与 SHA-256。第三方服务可用性随网络和时间变化，不能保证长期可用。维护者可更新 `mirrors`，不需要修改软件。
+目录中的两个服务在 2026-12-07 已使用 HTTPS 请求市场 JSON 和完整小插件包，校验实际响应与 SHA-256。第三方服务可用性随网络和时间变化，不能保证长期可用。维护者可更新 `mirrors`，不需要修改软件。
 
 ## 维护
 

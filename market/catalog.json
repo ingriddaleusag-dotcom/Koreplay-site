@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Koreplay 插件市场",
   "description": "公开发布的本体与插件，保留各架构的历史版本。",
-  "updatedAt": "2026-12-07T11:54:15.126010Z",
+  "updatedAt": "2026-12-07T12:19:47.879428Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -11,10 +11,6 @@
     {
       "name": "GH Proxy · org",
       "prefix": "https://gh-proxy.org/"
-    },
-    {
-      "name": "GH Proxy · vip",
-      "prefix": "https://ghproxy.vip/"
     }
   ],
   "entries": [
