@@ -1,18 +1,18 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v1.6.0-build.13",
-  "releaseName": "Koreplay v1.6.0-build.13",
-  "publishedAt": "2026-12-06T12:35:47Z",
-  "hostVersion": "1.0.10",
+  "releaseTag": "v1.6.0-build.15",
+  "releaseName": "Koreplay v1.6.0-build.15",
+  "publishedAt": "2026-12-08T08:10:36Z",
+  "hostVersion": "1.0.11",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
-      "version": "1.0.10",
-      "file": "Koreplay-mobile-universal-v1.0.10.apk",
-      "size": 16566374,
-      "sha256": "7579635d411e4713425cf6743a51459ee45254d8994977c3963291dde1fa35a4"
+      "version": "1.0.11",
+      "file": "Koreplay-mobile-universal-v1.0.11.apk",
+      "size": 16693415,
+      "sha256": "939c2421c4a92d0a684601da00519efda04d28eee1fcb0d6a4255139cdaf5539"
     },
     {
       "id": "ijk",
@@ -113,44 +113,44 @@
     {
       "id": "ui",
       "abi": "arm64-v8a",
-      "version": "1.0.12",
-      "file": "ui-arm64-v8a-v1.0.12.koreplugin",
-      "size": 5121321,
-      "sha256": "79a8a82fcdc95c7f48995c40057405c67db74db0e4088794376bb370e117d868"
+      "version": "1.0.13",
+      "file": "ui-arm64-v8a-v1.0.13.koreplugin",
+      "size": 5205458,
+      "sha256": "8d5266dd17d1232c838aa42cfa22123a6782dab6f52ec92f642a2ccd40faa984"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
-      "version": "1.0.12",
-      "file": "ui-armeabi-v7a-v1.0.12.koreplugin",
-      "size": 5121006,
-      "sha256": "18a5b88145ff43274e0f674aba5fd2ab7c48e28bd98f754a7c8b02aea1e86cfc"
+      "version": "1.0.13",
+      "file": "ui-armeabi-v7a-v1.0.13.koreplugin",
+      "size": 5205139,
+      "sha256": "653b6fad5d0a320f41ded0b3414f0ec67d456935d2cf212b1de3c77e7eabda10"
     },
     {
       "id": "demo",
       "abi": "arm64-v8a",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "计算器 Demo",
       "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
       "kind": "extension",
       "mark": "DE",
       "en": "demo",
-      "file": "demo-arm64-v8a-v1.0.1.koreplugin",
-      "size": 22079,
-      "sha256": "6d0bb8324ad3a240d8c25d1a17642d5e4d8d02648380f388bacd93d20cf3e7c7"
+      "file": "demo-arm64-v8a-v1.0.2.koreplugin",
+      "size": 65895,
+      "sha256": "c7753ae0268aa42849b6b1df6c567a4c12bb889fa0f70160853f15327ec191c7"
     },
     {
       "id": "demo",
       "abi": "armeabi-v7a",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "计算器 Demo",
       "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
       "kind": "extension",
       "mark": "DE",
       "en": "demo",
-      "file": "demo-armeabi-v7a-v1.0.1.koreplugin",
-      "size": 22080,
-      "sha256": "82a5742d51f877553942a04288a525f7fcc565e6654d6716f34cc89c3bbfb23c"
+      "file": "demo-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 65896,
+      "sha256": "09c1fbef030619b383dc3b3fe77c2dea26d336c14ce2d8eb3c1148e662e3eae5"
     },
     {
       "id": "nodeprojects",
@@ -181,28 +181,28 @@
     {
       "id": "zhuiju",
       "abi": "arm64-v8a",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-arm64-v8a-v1.0.7.koreplugin",
-      "size": 432725,
-      "sha256": "5090bfcfa9ea77746aacc1932a5ea5d7b215ef0ab8ff85d3ae00cebf8004b017"
+      "file": "zhuiju-arm64-v8a-v1.0.8.koreplugin",
+      "size": 437625,
+      "sha256": "78931f95944f432961e94f1813ab27fd680f06d7d5eadb7627b472ad168f9c80"
     },
     {
       "id": "zhuiju",
       "abi": "armeabi-v7a",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-armeabi-v7a-v1.0.7.koreplugin",
-      "size": 432725,
-      "sha256": "0783ce07a3f5a1603af53d3819e617487ff2c8b94b2a2d750e02891d5dd0af95"
+      "file": "zhuiju-armeabi-v7a-v1.0.8.koreplugin",
+      "size": 437626,
+      "sha256": "692347e1fe7acda73bf0fb51ae636c16e2b21a4875371960cdafa67364ad328a"
     }
   ],
   "checksums": "./data/SHA256SUMS"
