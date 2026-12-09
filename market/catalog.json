@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Koreplay 插件市场",
   "description": "公开发布的本体与插件，保留各架构的历史版本。",
-  "updatedAt": "2026-12-07T13:20:19.048793Z",
+  "updatedAt": "2026-12-09T09:17:26Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -21,6 +21,17 @@
       "description": "应用本体与插件管理。",
       "category": "本体",
       "versions": [
+        {
+          "version": "1.0.11",
+          "abi": "all",
+          "url": "./packages/host/1.0.11/all/Koreplay-mobile-universal-v1.0.11.apk",
+          "size": 16763047,
+          "sha256": "6ee01710d40d71dda13a6172c0a696a3365ae1144a439647c13d18bcc0b309c3",
+          "publishedAt": "2026-12-09T08:00:18Z",
+          "versionCode": 1006000,
+          "minSdk": 26,
+          "hostApi": 1
+        },
         {
           "version": "1.0.10",
           "abi": "all",
@@ -53,6 +64,38 @@
       "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "./packages/demo/1.0.2/armeabi-v7a/demo-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 65900,
+          "sha256": "93f11e290c66881c168a18822d6ef380227ec9742d5e616ca404167c6ddd8292",
+          "publishedAt": "2026-12-09T08:00:18Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
+          "incompatibleHostVersions": [
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "./packages/demo/1.0.2/arm64-v8a/demo-arm64-v8a-v1.0.2.koreplugin",
+          "size": 65897,
+          "sha256": "7f7a776bb92b1f252a0141fc496cece90cb52c9cb3bd53b6da240e4ca951d502",
+          "publishedAt": "2026-12-09T08:00:18Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
+          "incompatibleHostVersions": [
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
         {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
@@ -408,6 +451,38 @@
       "category": "界面",
       "versions": [
         {
+          "version": "1.0.13",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.0.13/armeabi-v7a/ui-armeabi-v7a-v1.0.13.koreplugin",
+          "size": 5157403,
+          "sha256": "052a669925888a4b4bcfd8362d4184ae07da9fafe4cb313b6278caaba12f78f3",
+          "publishedAt": "2026-12-09T08:00:18Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
+          "incompatibleHostVersions": [
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.13",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.0.13/arm64-v8a/ui-arm64-v8a-v1.0.13.koreplugin",
+          "size": 5157723,
+          "sha256": "0d290a606812329e9fdb1b85f2c2992b594b2514cebeaea78e5a0e602059b9ff",
+          "publishedAt": "2026-12-09T08:00:18Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
+          "incompatibleHostVersions": [
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
           "version": "1.0.12",
           "abi": "armeabi-v7a",
           "url": "./packages/ui/1.0.12/armeabi-v7a/ui-armeabi-v7a-v1.0.12.koreplugin",
@@ -449,6 +524,7 @@
           "maxHostApi": 1,
           "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
           "incompatibleHostVersions": [
+            "1.0.11",
             "1.0.10"
           ]
         },
@@ -464,6 +540,7 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
           "incompatibleHostVersions": [
+            "1.0.11",
             "1.0.10"
           ]
         }
@@ -511,6 +588,38 @@
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.0.8",
+          "abi": "armeabi-v7a",
+          "url": "./packages/zhuiju/1.0.8/armeabi-v7a/zhuiju-armeabi-v7a-v1.0.8.koreplugin",
+          "size": 437628,
+          "sha256": "73975c3227e50eaf4d395586f6bb4392e00e5df31e32cbe2a6c8b8bfb988308e",
+          "publishedAt": "2026-12-09T08:00:18Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
+          "incompatibleHostVersions": [
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.8",
+          "abi": "arm64-v8a",
+          "url": "./packages/zhuiju/1.0.8/arm64-v8a/zhuiju-arm64-v8a-v1.0.8.koreplugin",
+          "size": 437626,
+          "sha256": "201378f8c92d9518c235e5a4ef96b52054b507e75cfa65ae8066fe55f93116d4",
+          "publishedAt": "2026-12-09T08:00:18Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
+          "incompatibleHostVersions": [
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
         {
           "version": "1.0.7",
           "abi": "armeabi-v7a",
