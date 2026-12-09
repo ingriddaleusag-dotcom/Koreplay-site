@@ -417,7 +417,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4"
+          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
+          "incompatibleHostVersions": [
+            "1.0.9"
+          ]
         },
         {
           "version": "1.0.12",
@@ -429,7 +432,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
+          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
+          "incompatibleHostVersions": [
+            "1.0.9"
+          ]
         },
         {
           "version": "1.0.11",
@@ -441,7 +447,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4"
+          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
+          "incompatibleHostVersions": [
+            "1.0.10"
+          ]
         },
         {
           "version": "1.0.11",
@@ -453,7 +462,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
+          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
+          "incompatibleHostVersions": [
+            "1.0.10"
+          ]
         }
       ],
       "icon": "./icons/ui.png"
@@ -509,7 +521,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4"
+          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
+          "incompatibleHostVersions": [
+            "1.0.9"
+          ]
         },
         {
           "version": "1.0.7",
@@ -521,7 +536,10 @@
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
+          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
+          "incompatibleHostVersions": [
+            "1.0.9"
+          ]
         },
         {
           "version": "1.0.6",

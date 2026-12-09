@@ -1,8 +1,8 @@
 {
   "distribution": "restricted",
-  "releaseTag": "build15",
-  "releaseName": "Koreplay build15",
-  "publishedAt": "2026-12-08T13:04:33Z",
+  "releaseTag": "v1.6.0-build.14",
+  "releaseName": "Koreplay v1.6.0-build.14",
+  "publishedAt": "2026-12-09T07:30:17Z",
   "hostVersion": "1.0.11",
   "hostApi": 1,
   "packages": [
@@ -11,8 +11,8 @@
       "abi": "all",
       "version": "1.0.11",
       "file": "Koreplay-mobile-universal-v1.0.11.apk",
-      "size": 16910503,
-      "sha256": "8dba13c3c13b24eb803c4fbc2cf1724f898845e7dde7f723ad1a899486b20185"
+      "size": 16763047,
+      "sha256": "6ee01710d40d71dda13a6172c0a696a3365ae1144a439647c13d18bcc0b309c3"
     },
     {
       "id": "ijk",
@@ -65,18 +65,18 @@
     {
       "id": "node",
       "abi": "arm64-v8a",
-      "version": "1.0.2",
-      "file": "node-arm64-v8a-v1.0.2.koreplugin",
-      "size": 26793950,
-      "sha256": "d78b1177c4183243cb3f7b283a44ce23dc0a5b1bbe357215506e3f06702f0a97"
+      "version": "1.0.1",
+      "file": "node-arm64-v8a-v1.0.1.koreplugin",
+      "size": 26794162,
+      "sha256": "69b8f2691a5805069f7d30208750138020ac543d807be59cd702c33480e223e5"
     },
     {
       "id": "node",
       "abi": "armeabi-v7a",
-      "version": "1.0.2",
-      "file": "node-armeabi-v7a-v1.0.2.koreplugin",
-      "size": 36270994,
-      "sha256": "34da649ce6b013810c4c81f7a31719fa878ab614f61267c8213faee83275d3a6"
+      "version": "1.0.1",
+      "file": "node-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 36271208,
+      "sha256": "34bbf736094828aea4df492f6a893a0505bde34013bb641588a2991bf382973d"
     },
     {
       "id": "python",
@@ -115,16 +115,16 @@
       "abi": "arm64-v8a",
       "version": "1.0.13",
       "file": "ui-arm64-v8a-v1.0.13.koreplugin",
-      "size": 5157470,
-      "sha256": "9db77d463bbf5752a95a0e8f070099687ce3863ca56f7e165d7e3c2665f7a2da"
+      "size": 5157723,
+      "sha256": "0d290a606812329e9fdb1b85f2c2992b594b2514cebeaea78e5a0e602059b9ff"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
       "version": "1.0.13",
       "file": "ui-armeabi-v7a-v1.0.13.koreplugin",
-      "size": 5157150,
-      "sha256": "25210869896835f0242d388e7ca39e752afced6ab7dcb88ab79cd00c1312101e"
+      "size": 5157403,
+      "sha256": "052a669925888a4b4bcfd8362d4184ae07da9fafe4cb313b6278caaba12f78f3"
     },
     {
       "id": "demo",
@@ -136,8 +136,8 @@
       "mark": "DE",
       "en": "demo",
       "file": "demo-arm64-v8a-v1.0.2.koreplugin",
-      "size": 65742,
-      "sha256": "5989968f0813e2e87584553265b9bbd54965ffa393bc6163c23881cb952e73d2"
+      "size": 65897,
+      "sha256": "7f7a776bb92b1f252a0141fc496cece90cb52c9cb3bd53b6da240e4ca951d502"
     },
     {
       "id": "demo",
@@ -149,34 +149,34 @@
       "mark": "DE",
       "en": "demo",
       "file": "demo-armeabi-v7a-v1.0.2.koreplugin",
-      "size": 65743,
-      "sha256": "c8327b3dc4b8a37f97ea839262b24f42d8ffa7a664ad5eefbc545c6edca7c2f2"
+      "size": 65900,
+      "sha256": "93f11e290c66881c168a18822d6ef380227ec9742d5e616ca404167c6ddd8292"
     },
     {
       "id": "nodeprojects",
       "abi": "arm64-v8a",
-      "version": "1.0.2",
+      "version": "1.0.1",
       "name": "Node.js 项目管理器",
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "kind": "extension",
       "mark": "NO",
       "en": "nodeprojects",
-      "file": "nodeprojects-arm64-v8a-v1.0.2.koreplugin",
-      "size": 226848,
-      "sha256": "1caeeca2c87b6a1df17c85a91beb455984530a3182a3420d7871ad6750e83b03"
+      "file": "nodeprojects-arm64-v8a-v1.0.1.koreplugin",
+      "size": 227146,
+      "sha256": "79c762dec73aeeea4c742d506c1a45258dd6e390b4857440db989b8db4d15d9c"
     },
     {
       "id": "nodeprojects",
       "abi": "armeabi-v7a",
-      "version": "1.0.2",
+      "version": "1.0.1",
       "name": "Node.js 项目管理器",
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "kind": "extension",
       "mark": "NO",
       "en": "nodeprojects",
-      "file": "nodeprojects-armeabi-v7a-v1.0.2.koreplugin",
-      "size": 226850,
-      "sha256": "785ce888c62170abd9df25a3ad258f987c8423a5fba25da685f9ee1aa3d753d3"
+      "file": "nodeprojects-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 227149,
+      "sha256": "30e366e323336d5cee357846e2a1457fa50eb1e657068e810380b379cc696b62"
     },
     {
       "id": "zhuiju",
@@ -188,8 +188,8 @@
       "mark": "ZH",
       "en": "zhuiju",
       "file": "zhuiju-arm64-v8a-v1.0.8.koreplugin",
-      "size": 437431,
-      "sha256": "a554358e2235520b3e8ef5a0e3dba4e88ff9f2a0ffc67f757cd12961989d8216"
+      "size": 437626,
+      "sha256": "201378f8c92d9518c235e5a4ef96b52054b507e75cfa65ae8066fe55f93116d4"
     },
     {
       "id": "zhuiju",
@@ -201,8 +201,8 @@
       "mark": "ZH",
       "en": "zhuiju",
       "file": "zhuiju-armeabi-v7a-v1.0.8.koreplugin",
-      "size": 437433,
-      "sha256": "705138c6c012fc4d6783825ab311ff57657ce142b9aa7521fd69e75dbaf15857"
+      "size": 437628,
+      "sha256": "73975c3227e50eaf4d395586f6bb4392e00e5df31e32cbe2a6c8b8bfb988308e"
     }
   ],
   "checksums": "./data/SHA256SUMS"
