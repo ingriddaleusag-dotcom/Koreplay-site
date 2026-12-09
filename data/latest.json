@@ -1,8 +1,8 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v1.6.0-build.14",
-  "releaseName": "Koreplay v1.6.0-build.14",
-  "publishedAt": "2026-12-09T07:30:17Z",
+  "releaseTag": "v1.6.0-build.15",
+  "releaseName": "Koreplay v1.6.0-build.15",
+  "publishedAt": "2026-12-09T08:00:18Z",
   "hostVersion": "1.0.11",
   "hostApi": 1,
   "packages": [
