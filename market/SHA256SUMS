@@ -41,6 +41,8 @@ fb8260ea0d9cb94c2b5f1c9c20151e2d07d88944f078ec98a454774b73570787  packages/ui/1.
 79a8a82fcdc95c7f48995c40057405c67db74db0e4088794376bb370e117d868  packages/ui/1.0.12/arm64-v8a/ui-arm64-v8a-v1.0.12.koreplugin
 2ae1549c7370170160b5f93b1dfbfd9bb967050d12945071c5dd7b9f4ac0f2a5  packages/ui/1.0.11/armeabi-v7a/ui-armeabi-v7a-v1.0.11.koreplugin
 33abc36caf6acecb0a425b8917299c779e99abdfb4a9e52cea614e4e88c44c42  packages/ui/1.0.11/arm64-v8a/ui-arm64-v8a-v1.0.11.koreplugin
+a7746f769085922bef8b41965a05e9e34ea685554b2d7e43477d577dec0fccba  packages/webpages/1.0.6/armeabi-v7a/webpages-armeabi-v7a-v1.0.6.koreplugin
+d791505d5dbd71817e31e26de1c3b06b6065facb7c7acdd776c2ef01a5cb8e61  packages/webpages/1.0.6/arm64-v8a/webpages-arm64-v8a-v1.0.6.koreplugin
 fa274b44e706e155df674bcebac6805901c95c6e8bb81967ed2c7211be059097  packages/webpages/1.0.5/armeabi-v7a/webpages-armeabi-v7a-v1.0.5.koreplugin
 f914fa223ebd6c0e1fb2bf828da4d724a9cc1115e90c6206c3a54cddd0e51d8c  packages/webpages/1.0.5/arm64-v8a/webpages-arm64-v8a-v1.0.5.koreplugin
 b6b273ee33f6a293e8dcd6d40acdb0182ce36a4fbcd703100f8601a9f5f97b2d  packages/zhuiju/1.0.9/armeabi-v7a/zhuiju-armeabi-v7a-v1.0.9.koreplugin

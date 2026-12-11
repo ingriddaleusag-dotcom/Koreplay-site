@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Koreplay 插件市场",
   "description": "公开发布的本体与插件，保留各架构的历史版本。",
-  "updatedAt": "2026-12-10T10:38:24Z",
+  "updatedAt": "2026-12-11T07:06:09Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -692,6 +692,30 @@
       "description": "从底部导航浏览网页，支持媒体资源、搜索与播放。",
       "category": "扩展",
       "versions": [
+        {
+          "version": "1.0.6",
+          "abi": "armeabi-v7a",
+          "url": "./packages/webpages/1.0.6/armeabi-v7a/webpages-armeabi-v7a-v1.0.6.koreplugin",
+          "size": 101327,
+          "sha256": "a7746f769085922bef8b41965a05e9e34ea685554b2d7e43477d577dec0fccba",
+          "publishedAt": "2026-12-11T07:06:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4"
+        },
+        {
+          "version": "1.0.6",
+          "abi": "arm64-v8a",
+          "url": "./packages/webpages/1.0.6/arm64-v8a/webpages-arm64-v8a-v1.0.6.koreplugin",
+          "size": 101328,
+          "sha256": "d791505d5dbd71817e31e26de1c3b06b6065facb7c7acdd776c2ef01a5cb8e61",
+          "publishedAt": "2026-12-11T07:06:09Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442"
+        },
         {
           "version": "1.0.5",
           "abi": "armeabi-v7a",
